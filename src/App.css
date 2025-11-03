@@ -1,0 +1,18 @@
+/* Custom slider styles for range inputs */
+.slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  background: #1ed760;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  background: #1ed760;
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+}
